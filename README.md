@@ -1,6 +1,6 @@
 # Umair Qudoos
 
-I’m a marketing engineer. I build landing pages, connect forms to CRMs and trace paid campaigns through to sales.
+I’m a marketing engineer. I build and manage websites, improve visibility across search and AI, run paid ads, email and social campaigns, and automate the workflows that keep your business running.
 
 ## Two checks you can run
 
