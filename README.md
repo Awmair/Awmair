@@ -1,16 +1,21 @@
 # Umair Qudoos
 
-I’m a marketing engineer. I build and manage websites, improve visibility across search and AI, run paid ads, email and social campaigns, and automate the workflows that keep your business running.
+I’m a marketing engineer. I write the copy and the code.
 
-## Two checks you can run
+Say a product is back in stock. I write the email, test checkout on my phone and make sure anyone who buys it stops getting reminders to buy it.
 
-**Where did the first UTM tag go?** A redirect can pass the click ID and still lose the traffic source. I tested five redirect rules across four HTTP status codes. [Run the experiment and inspect the 20 results](https://github.com/Awmair/campaign-url-builder/tree/main/experiments).
+[See my work](https://umairqudoos.com/) · [Try my free tools](https://umairqudoos.com/tools/)
 
-**How fast do leads get a reply?** If you measure only the people who heard back, a team can appear to meet its target while some enquiries go unanswered. [Try the ten-enquiry example](https://github.com/Awmair/marketing-workflow-tools#audit-first-replies-without-hiding-unanswered-leads).
+## Did we reply within an hour?
 
-## Tools
+Say ten people write to you. Seven get a reply on time, one gets a late reply and two never hear back.
 
-- [Campaign URL builder](https://github.com/Awmair/campaign-url-builder) removes old campaign tags and click IDs before a new link goes out.
-- [Marketing workflow tools](https://github.com/Awmair/marketing-workflow-tools) include four calculators, a CRM checklist and a workflow planner.
+Count only the eight replies and you get 88%. Count all ten and you get 70%.
 
-Both work from disk without an account. You can also [use them in your browser](https://umairqudoos.com/tools/) or [read about my work](https://umairqudoos.com/about/).
+[Try the numbers](https://github.com/Awmair/marketing-workflow-tools#audit-first-replies-without-hiding-unanswered-leads) · [Open the calculator](https://umairqudoos.com/tools/lead-response-calculator/)
+
+## Where did the first UTM tag go?
+
+I tested a redirect that kept the ad click ID but lost the source. A second question mark turned the source into part of the previous value.
+
+[See all 20 test results](https://github.com/Awmair/campaign-url-builder/tree/main/experiments) · [Build a campaign link](https://umairqudoos.com/tools/utm-builder/)
